@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Año Nuevo 2026</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="stars"></div>
+    <div class="glass-container">
+        <div class="msg">Feliz Año Nuevo</div>
+        <div class="year">
+            <div class="static_year">
+                <span class="y1">2</span>
+                <span class="y2">0</span>
+                <span class="y3">2</span>
+            </div>
+            <div class="changing_year">
+                <span class="old">5</span>
+                <span class="new">6</span>
+                <div class="balloon"></div>
+            </div>
+        </div>
+        <div class="sub-msg">
+            Gracias por ser parte de este 2025. Deseo de corazón que este nuevo año venga cargado de nuevos
+            aprendizajes, nuevos retos, nuevas oportunidades y muchas más metas cumplidas.<br><br>
+
+        </div>
+    </div>
+
+    <div class="fireworks-container">
+        <div class="firework" id="firework1">
+            <div class="cracker"></div>
+            <div class="cracker"></div>
+            <div class="cracker"></div>
+            <div class="cracker"></div>
+            <div class="cracker"></div>
+            <div class="cracker"></div>
+            <div class="cracker"></div>
+            <div class="cracker"></div>
+            <div class="cracker"></div>
+            <div class="cracker"></div>
+            <div class="cracker"></div>
+            <div class="cracker"></div>
+        </div>
+        <div class="firework" id="firework2">
+            <div class="cracker"></div>
+            <div class="cracker"></div>
+            <div class="cracker"></div>
+            <div class="cracker"></div>
+            <div class="cracker"></div>
+            <div class="cracker"></div>
+            <div class="cracker"></div>
+            <div class="cracker"></div>
+            <div class="cracker"></div>
+            <div class="cracker"></div>
+            <div class="cracker"></div>
+            <div class="cracker"></div>
+        </div>
+        <div class="firework" id="firework3">
+            <div class="cracker"></div>
+            <div class="cracker"></div>
+            <div class="cracker"></div>
+            <div class="cracker"></div>
+            <div class="cracker"></div>
+            <div class="cracker"></div>
+            <div class="cracker"></div>
+            <div class="cracker"></div>
+            <div class="cracker"></div>
+            <div class="cracker"></div>
+            <div class="cracker"></div>
+            <div class="cracker"></div>
+        </div>
+    </div>
+
+    <script>
+        // Generate random stars
+        const starsContainer = document.getElementById('stars');
+        const starCount = 100;
+
+        for (let i = 0; i < starCount; i++) {
+            const star = document.createElement('div');
+            star.className = 'star';
+
+            // Random position
+            const x = Math.random() * 100;
+            const y = Math.random() * 100;
+
+            // Random delay and duration
+            const delay = Math.random() * 5;
+            const duration = 2 + Math.random() * 3;
+
+            star.style.left = `${x}%`;
+            star.style.top = `${y}%`;
+            star.style.animationDelay = `${delay}s`;
+            star.style.animationDuration = `${duration}s`;
+
+            starsContainer.appendChild(star);
+        }
+    </script>
+</body>
+
+</html>
